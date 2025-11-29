@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Movies</title>
+    <link rel="stylesheet" href="/Assets/styleSearch.css">
+</head>
+
+<body>
+
+    <header>
+         <div class="logo-container">
+            <img src="/Assets/Imagers/Gemini_Generated_Image_27f3n327f3n327f3-modified.png" alt="Website Logo" class="logo-img">
+        <span class="site-name">Wicky Movies</span>
+        </div>
+        <a href="app.html">
+        <button class="back-btn">⬅ Back</button></a>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h1>Search for a Movie 🔍</h1>
+
+            <div class="search-box">
+                <label for="movie-search" class="visually-hidden">Search Movie</label>
+                <input id="movie-search" type="text" placeholder="Type movie name here..." class="search-input">
+                <button class="search-button">Search</button>
+            </div>
+
+            <p class="hint-text">Example: Spider-Man, Avatar, Inception...</p>
+        </section>
+
+        <section class="results">
+    <h2>Movie Results</h2>
+    <div class="movie-card">
+        <div class="poster-box">
+            <img id="poster" src="" alt="Movie Poster will appear here">
+        </div>
+        <div class="details-box">
+            <h2 id="title">Movie Title</h2>
+            <p id="Rating">IMDb Rating</p>
+            <p id="release">Release Date</p>
+            <p id="actors">Actors</p>
+            <p id="genere">Genre</p>
+            <p id="summary">Plot</p>
+            <p id="awards">Awards</p>
+            <p id="pg"></p>
+            <p id="boxoffice">Box Office</p>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <a href="app.html"><button class="go-back-btn">Return to Home</button></a>
+        <p>MovieSearch 2025 | Find your next movie 🎞</p>
+    </footer>
+
+    <script src="/Assets/searchApp.js"></script>
+</body>
+
+</html>
